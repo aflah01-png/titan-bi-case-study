@@ -1,0 +1,623 @@
+{
+  "name": "Titan",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "Years",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearNo",
+            "dataType": "int64",
+            "sourceColumn": "YearNo",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Years",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Year = text, YearNo = Int64.Type],",
+                "        {",
+                "        {\"FY21\", 2021},",
+                "        {\"FY22\", 2022},",
+                "        {\"FY23\", 2023},",
+                "        {\"FY24\", 2024},",
+                "        {\"FY25\", 2025}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Financials",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Metric",
+            "dataType": "string",
+            "sourceColumn": "Metric",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Crore",
+            "dataType": "int64",
+            "sourceColumn": "Crore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceId",
+            "dataType": "string",
+            "sourceColumn": "SourceId",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Financials",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Year = text, Metric = text, Crore = Int64.Type, SourceId = text],",
+                "        {",
+                "        {\"FY21\", \"closing_inventory\", 8408, \"S5\"},",
+                "        {\"FY22\", \"sale_of_products\", 27417, \"S2\"},",
+                "        {\"FY23\", \"sale_of_products\", 37924, \"S2\"},",
+                "        {\"FY24\", \"sale_of_products\", 46751, \"S3\"},",
+                "        {\"FY25\", \"sale_of_products\", 57143, \"S4\"},",
+                "        {\"FY22\", \"other_operating_revenue\", 1382, \"S2\"},",
+                "        {\"FY23\", \"other_operating_revenue\", 2651, \"S2\"},",
+                "        {\"FY24\", \"other_operating_revenue\", 4333, \"S3\"},",
+                "        {\"FY25\", \"other_operating_revenue\", 3313, \"S4\"},",
+                "        {\"FY22\", \"other_income\", 234, \"S2\"},",
+                "        {\"FY23\", \"other_income\", 308, \"S2\"},",
+                "        {\"FY24\", \"other_income\", 533, \"S3\"},",
+                "        {\"FY25\", \"other_income\", 486, \"S4\"},",
+                "        {\"FY22\", \"bullion_sales\", 1045, \"S2\"},",
+                "        {\"FY23\", \"bullion_sales\", 2208, \"S2\"},",
+                "        {\"FY24\", \"bullion_sales\", 4116, \"S3\"},",
+                "        {\"FY25\", \"bullion_sales\", 3124, \"S4\"},",
+                "        {\"FY22\", \"cost_of_materials\", 22108, \"S2\"},",
+                "        {\"FY23\", \"cost_of_materials\", 26891, \"S2\"},",
+                "        {\"FY24\", \"cost_of_materials\", 36104, \"S3\"},",
+                "        {\"FY25\", \"cost_of_materials\", 47708, \"S4\"},",
+                "        {\"FY22\", \"purchase_of_stock_in_trade\", 4328, \"S2\"},",
+                "        {\"FY23\", \"purchase_of_stock_in_trade\", 5698, \"S2\"},",
+                "        {\"FY24\", \"purchase_of_stock_in_trade\", 5999, \"S3\"},",
+                "        {\"FY25\", \"purchase_of_stock_in_trade\", 7563, \"S4\"},",
+                "        {\"FY22\", \"change_in_inventories\", -4795, \"S2\"},",
+                "        {\"FY23\", \"change_in_inventories\", -2234, \"S2\"},",
+                "        {\"FY24\", \"change_in_inventories\", -2671, \"S3\"},",
+                "        {\"FY25\", \"change_in_inventories\", -7815, \"S4\"},",
+                "        {\"FY22\", \"employee_benefits\", 1349, \"S2\"},",
+                "        {\"FY23\", \"employee_benefits\", 1647, \"S2\"},",
+                "        {\"FY24\", \"employee_benefits\", 1864, \"S3\"},",
+                "        {\"FY25\", \"employee_benefits\", 2156, \"S4\"},",
+                "        {\"FY22\", \"finance_costs\", 218, \"S2\"},",
+                "        {\"FY23\", \"finance_costs\", 300, \"S2\"},",
+                "        {\"FY24\", \"finance_costs\", 619, \"S3\"},",
+                "        {\"FY25\", \"finance_costs\", 953, \"S4\"},",
+                "        {\"FY22\", \"depreciation\", 399, \"S2\"},",
+                "        {\"FY23\", \"depreciation\", 441, \"S2\"},",
+                "        {\"FY24\", \"depreciation\", 584, \"S3\"},",
+                "        {\"FY25\", \"depreciation\", 693, \"S4\"},",
+                "        {\"FY22\", \"advertising\", 590, \"S2\"},",
+                "        {\"FY23\", \"advertising\", 966, \"S2\"},",
+                "        {\"FY24\", \"advertising\", 1148, \"S3\"},",
+                "        {\"FY25\", \"advertising\", 1308, \"S4\"},",
+                "        {\"FY22\", \"other_expenses\", 1878, \"S2\"},",
+                "        {\"FY23\", \"other_expenses\", 2728, \"S2\"},",
+                "        {\"FY24\", \"other_expenses\", 3348, \"S3\"},",
+                "        {\"FY25\", \"other_expenses\", 3842, \"S4\"},",
+                "        {\"FY22\", \"share_of_associate\", 0, \"S2\"},",
+                "        {\"FY23\", \"share_of_associate\", 1, \"S2\"},",
+                "        {\"FY24\", \"share_of_associate\", 1, \"S3\"},",
+                "        {\"FY25\", \"share_of_associate\", 0, \"S4\"},",
+                "        {\"FY22\", \"exceptional_items\", 54, \"S2\"},",
+                "        {\"FY23\", \"exceptional_items\", 0, \"S2\"},",
+                "        {\"FY24\", \"exceptional_items\", 0, \"S3\"},",
+                "        {\"FY25\", \"exceptional_items\", 0, \"S4\"},",
+                "        {\"FY22\", \"profit_before_tax\", 2904, \"S2\"},",
+                "        {\"FY23\", \"profit_before_tax\", 4447, \"S2\"},",
+                "        {\"FY24\", \"profit_before_tax\", 4623, \"S3\"},",
+                "        {\"FY25\", \"profit_before_tax\", 4535, \"S4\"},",
+                "        {\"FY22\", \"tax\", 706, \"S2\"},",
+                "        {\"FY23\", \"tax\", 1173, \"S2\"},",
+                "        {\"FY24\", \"tax\", 1127, \"S3\"},",
+                "        {\"FY25\", \"tax\", 1198, \"S4\"},",
+                "        {\"FY22\", \"profit_after_tax\", 2198, \"S2\"},",
+                "        {\"FY23\", \"profit_after_tax\", 3274, \"S2\"},",
+                "        {\"FY24\", \"profit_after_tax\", 3496, \"S3\"},",
+                "        {\"FY25\", \"profit_after_tax\", 3337, \"S4\"},",
+                "        {\"FY22\", \"closing_inventory\", 13609, \"S2\"},",
+                "        {\"FY23\", \"closing_inventory\", 16584, \"S2\"},",
+                "        {\"FY24\", \"closing_inventory\", 19051, \"S3\"},",
+                "        {\"FY25\", \"closing_inventory\", 28184, \"S4\"}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Segments",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IncomeCrore",
+            "dataType": "int64",
+            "sourceColumn": "IncomeCrore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EbitCrore",
+            "dataType": "int64",
+            "sourceColumn": "EbitCrore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceId",
+            "dataType": "string",
+            "sourceColumn": "SourceId",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Segments",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Year = text, Segment = text, IncomeCrore = Int64.Type, EbitCrore = Int64.Type, SourceId = text],",
+                "        {",
+                "        {\"FY22\", \"Jewellery\", 25523, 3055, \"S2\"},",
+                "        {\"FY23\", \"Jewellery\", 35914, 4387, \"S2\"},",
+                "        {\"FY24\", \"Jewellery\", 45524, 4812, \"S3\"},",
+                "        {\"FY25\", \"Jewellery\", 53966, 4899, \"S4\"},",
+                "        {\"FY22\", \"Watches & Wearables\", 2317, 74, \"S2\"},",
+                "        {\"FY23\", \"Watches & Wearables\", 3310, 408, \"S2\"},",
+                "        {\"FY24\", \"Watches & Wearables\", 3930, 393, \"S3\"},",
+                "        {\"FY25\", \"Watches & Wearables\", 4598, 548, \"S4\"},",
+                "        {\"FY22\", \"EyeCare\", 517, 51, \"S2\"},",
+                "        {\"FY23\", \"EyeCare\", 689, 98, \"S2\"},",
+                "        {\"FY24\", \"EyeCare\", 726, 80, \"S3\"},",
+                "        {\"FY25\", \"EyeCare\", 801, 80, \"S4\"},",
+                "        {\"FY22\", \"Others\", 545, -14, \"S2\"},",
+                "        {\"FY23\", \"Others\", 805, -48, \"S2\"},",
+                "        {\"FY24\", \"Others\", 1138, 5, \"S3\"},",
+                "        {\"FY25\", \"Others\", 1275, 8, \"S4\"},",
+                "        {\"FY22\", \"Corporate\", 131, -44, \"S2\"},",
+                "        {\"FY23\", \"Corporate\", 165, -98, \"S2\"},",
+                "        {\"FY24\", \"Corporate\", 299, -48, \"S3\"},",
+                "        {\"FY25\", \"Corporate\", 302, -47, \"S4\"}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stores",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "StoreCount",
+            "dataType": "int64",
+            "sourceColumn": "StoreCount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceId",
+            "dataType": "string",
+            "sourceColumn": "SourceId",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Stores",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Year = text, StoreCount = Int64.Type, SourceId = text],",
+                "        {",
+                "        {\"FY22\", 2178, \"S1\"},",
+                "        {\"FY23\", 2710, \"S6\"},",
+                "        {\"FY24\", 3035, \"S7\"},",
+                "        {\"FY25\", 3312, \"S8\"}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "OneOffs",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Item",
+            "dataType": "string",
+            "sourceColumn": "Item",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ImpactCrore",
+            "dataType": "int64",
+            "sourceColumn": "ImpactCrore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceId",
+            "dataType": "string",
+            "sourceColumn": "SourceId",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "OneOffs",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Year = text, Quarter = text, Item = text, ImpactCrore = Int64.Type, SourceId = text],",
+                "        {",
+                "        {\"FY25\", \"Q2\", \"Gold customs duty cut\", -290, \"S9\"},",
+                "        {\"FY25\", \"Q3\", \"Gold customs duty cut\", -253, \"S10\"}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Drivers",
+        "columns": [
+          {
+            "name": "Driver",
+            "dataType": "string",
+            "sourceColumn": "Driver",
+            "summarizeBy": "none",
+            "sortByColumn": "DriverNo"
+          },
+          {
+            "name": "DriverNo",
+            "dataType": "int64",
+            "sourceColumn": "DriverNo",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Drivers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Driver = text, DriverNo = Int64.Type],",
+                "        {",
+                "        {\"Cost of goods\", 1},",
+                "        {\"Employee costs\", 2},",
+                "        {\"Other expenses\", 3},",
+                "        {\"Advertising\", 4},",
+                "        {\"Depreciation\", 5}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sources",
+        "columns": [
+          {
+            "name": "SourceId",
+            "dataType": "string",
+            "sourceColumn": "SourceId",
+            "summarizeBy": "none",
+            "sortByColumn": "SourceNo"
+          },
+          {
+            "name": "Document",
+            "dataType": "string",
+            "sourceColumn": "Document",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Url",
+            "dataType": "string",
+            "sourceColumn": "Url",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceNo",
+            "dataType": "int64",
+            "sourceColumn": "SourceNo",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sources",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [SourceId = text, Document = text, Url = text, SourceNo = Int64.Type],",
+                "        {",
+                "        {\"S1\", \"Q4 FY22 earnings presentation\", \"https://www.titancompany.in/sites/default/files/2023-08/TitanEarningsPresentationQ4FY22_0.pdf\", 1},",
+                "        {\"S2\", \"Q4 FY23 audited results (FY23 and FY22 comparatives)\", \"https://www.titancompany.in/sites/default/files/2023-08/Q4FY23%20Financial%20Results.pdf\", 2},",
+                "        {\"S3\", \"Q4 FY24 audited results\", \"https://www.titancompany.in/sites/default/files/2024-05/QuickresultQ4202324.pdf\", 3},",
+                "        {\"S4\", \"Q4 FY25 audited results\", \"https://www.titancompany.in/sites/default/files/2025-05/SEoutcome%20-%20Copy.pdf\", 4},",
+                "        {\"S5\", \"FY22 consolidated financial statements\", \"https://www.titancompany.in/sites/default/files/2023-07/Consolidated%20Financial%20Statement-2022.pdf\", 5},",
+                "        {\"S6\", \"Annual Report 2022-23\", \"https://www.titancompany.in/sites/default/files/2024-06/Titan%20AR%202022-23.pdf\", 6},",
+                "        {\"S7\", \"Q4 FY24 earnings presentation\", \"https://www.titancompany.in/sites/default/files/2024-05/Q4FY24%20Earnings%20Presentation.pdf\", 7},",
+                "        {\"S8\", \"Q4 FY25 earnings presentation\", \"https://www.titancompany.in/sites/default/files/2025-05/Q4FY25%20-%20Earnings%20presentation%20Uploaded.pdf\", 8},",
+                "        {\"S9\", \"Q2 FY26 earnings presentation (note on Q2 FY25)\", \"https://www.bseindia.com/xml-data/corpfiling/AttachHis/5f5f3ace-fe6b-4549-952e-8f8c2a9dbe23.pdf\", 9},",
+                "        {\"S10\", \"Q3 FY25 results\", \"https://www.titancompany.in/sites/default/files/2025-02/Q3FY25%20-%20Financial%20results%20(uploaded).pdf\", 10}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Calculations",
+        "columns": [
+          {
+            "name": "Unused",
+            "dataType": "string",
+            "sourceColumn": "Unused",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calculations",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(",
+                "        type table [Unused = text],",
+                "        {",
+                "        {\"-\"}",
+                "        })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Bullion Sales",
+            "expression": "CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"bullion_sales\" } )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Income",
+            "expression": "CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"sale_of_products\", \"other_operating_revenue\", \"other_income\" } ) - [Bullion Sales]",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "EBIT",
+            "expression": "CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"profit_before_tax\", \"finance_costs\", \"exceptional_items\" } )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "EBIT Margin",
+            "expression": "DIVIDE ( [EBIT], [Income] )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Duty Loss",
+            "expression": "- SUM ( OneOffs[ImpactCrore] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "EBIT Margin ex Duty",
+            "expression": "DIVIDE ( [EBIT] + [Duty Loss], [Income] )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Cost of Goods",
+            "expression": "CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"cost_of_materials\", \"purchase_of_stock_in_trade\", \"change_in_inventories\" } )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Closing Inventory All Years",
+            "expression": "CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"closing_inventory\" } )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Inventory",
+            "expression": "IF ( MAX ( Years[YearNo] ) > 2021, [Closing Inventory All Years] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Opening Inventory",
+            "expression": "VAR y = MAX ( Years[YearNo] ) RETURN CALCULATE ( [Closing Inventory All Years], REMOVEFILTERS ( Years ), Years[YearNo] = y - 1 )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Inventory Turnover",
+            "expression": "IF ( NOT ISBLANK ( [Cost of Goods] ), DIVIDE ( [Cost of Goods], ( [Opening Inventory] + [Inventory] ) / 2 ) )",
+            "formatString": "0.00\"x\""
+          },
+          {
+            "name": "Store Count",
+            "expression": "SUM ( Stores[StoreCount] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Segment Income",
+            "expression": "SUM ( Segments[IncomeCrore] ) - IF ( \"Jewellery\" IN VALUES ( Segments[Segment] ), [Bullion Sales] )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Segment EBIT Margin",
+            "expression": "IF ( SELECTEDVALUE ( Segments[Segment] ) IN { \"Jewellery\", \"Watches & Wearables\", \"EyeCare\" }, DIVIDE ( SUM ( Segments[EbitCrore] ), [Segment Income] ) )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Driver Cost Share",
+            "expression": "VAR d = SELECTEDVALUE ( Drivers[Driver] ) VAR cost = SWITCH ( d, \"Cost of goods\", [Cost of Goods] - [Bullion Sales], \"Employee costs\", CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"employee_benefits\" } ), \"Other expenses\", CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"other_expenses\" } ), \"Advertising\", CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"advertising\" } ), \"Depreciation\", CALCULATE ( SUM ( Financials[Crore] ), Financials[Metric] IN { \"depreciation\" } ) ) RETURN DIVIDE ( cost, [Income] )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Margin Effect FY23 to FY25",
+            "expression": "CALCULATE ( [Driver Cost Share], Years[Year] = \"FY23\" ) - CALCULATE ( [Driver Cost Share], Years[Year] = \"FY25\" )",
+            "formatString": "+0.0%;-0.0%"
+          },
+          {
+            "name": "Income FY25",
+            "expression": "CALCULATE ( [Income], Years[Year] = \"FY25\" )",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "EBIT Margin FY25",
+            "expression": "CALCULATE ( [EBIT Margin], Years[Year] = \"FY25\" )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Margin ex Duty FY25",
+            "expression": "CALCULATE ( [EBIT Margin ex Duty], Years[Year] = \"FY25\" )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Turnover FY25",
+            "expression": "CALCULATE ( [Inventory Turnover], Years[Year] = \"FY25\" )",
+            "formatString": "0.00\"x\""
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Financials_Years",
+        "fromTable": "Financials",
+        "fromColumn": "Year",
+        "toTable": "Years",
+        "toColumn": "Year"
+      },
+      {
+        "name": "Segments_Years",
+        "fromTable": "Segments",
+        "fromColumn": "Year",
+        "toTable": "Years",
+        "toColumn": "Year"
+      },
+      {
+        "name": "Stores_Years",
+        "fromTable": "Stores",
+        "fromColumn": "Year",
+        "toTable": "Years",
+        "toColumn": "Year"
+      },
+      {
+        "name": "OneOffs_Years",
+        "fromTable": "OneOffs",
+        "fromColumn": "Year",
+        "toTable": "Years",
+        "toColumn": "Year"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

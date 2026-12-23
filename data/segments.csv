@@ -1,0 +1,21 @@
+fiscal_year,segment,income_incl_bullion_crore,ebit_crore,source_id
+FY22,Jewellery,25523,3055,S2
+FY23,Jewellery,35914,4387,S2
+FY24,Jewellery,45524,4812,S3
+FY25,Jewellery,53966,4899,S4
+FY22,Watches & Wearables,2317,74,S2
+FY23,Watches & Wearables,3310,408,S2
+FY24,Watches & Wearables,3930,393,S3
+FY25,Watches & Wearables,4598,548,S4
+FY22,EyeCare,517,51,S2
+FY23,EyeCare,689,98,S2
+FY24,EyeCare,726,80,S3
+FY25,EyeCare,801,80,S4
+FY22,Others,545,-14,S2
+FY23,Others,805,-48,S2
+FY24,Others,1138,5,S3
+FY25,Others,1275,8,S4
+FY22,Corporate,131,-44,S2
+FY23,Corporate,165,-98,S2
+FY24,Corporate,299,-48,S3
+FY25,Corporate,302,-47,S4

@@ -1,0 +1,195 @@
+{
+  "config": "{\"version\": \"5.55\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "page0000000000000000",
+      "displayName": "Growth vs margin",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 12,
+          "z": 1000,
+          "width": 1240,
+          "height": 48,
+          "config": "{\"name\": \"v0000000000000000001\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 12, \"z\": 1000, \"width\": 1240, \"height\": 48, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Titan's income doubled in three years. Its margin peaked in FY23.\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 70,
+          "z": 2000,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"v0000000000000000002\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 70, \"z\": 2000, \"width\": 300, \"height\": 120, \"tabOrder\": 2000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Calculations.Income FY25\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c0\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c0\"}}, \"Property\": \"Income FY25\"}, \"Name\": \"Calculations.Income FY25\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'FY25 income, ₹ crore'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 332,
+          "y": 70,
+          "z": 3000,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"v0000000000000000003\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 332, \"y\": 70, \"z\": 3000, \"width\": 300, \"height\": 120, \"tabOrder\": 3000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Calculations.EBIT Margin FY25\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c0\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c0\"}}, \"Property\": \"EBIT Margin FY25\"}, \"Name\": \"Calculations.EBIT Margin FY25\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'FY25 EBIT margin'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 70,
+          "z": 4000,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"v0000000000000000004\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 70, \"z\": 4000, \"width\": 300, \"height\": 120, \"tabOrder\": 4000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Calculations.Margin ex Duty FY25\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c0\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c0\"}}, \"Property\": \"Margin ex Duty FY25\"}, \"Name\": \"Calculations.Margin ex Duty FY25\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'FY25 margin without gold duty loss'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 956,
+          "y": 70,
+          "z": 5000,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"v0000000000000000005\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 956, \"y\": 70, \"z\": 5000, \"width\": 300, \"height\": 120, \"tabOrder\": 5000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Calculations.Turnover FY25\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c0\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c0\"}}, \"Property\": \"Turnover FY25\"}, \"Name\": \"Calculations.Turnover FY25\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'FY25 inventory turnover'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 205,
+          "z": 6000,
+          "width": 612,
+          "height": 440,
+          "config": "{\"name\": \"v0000000000000000006\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 205, \"z\": 6000, \"width\": 612, \"height\": 440, \"tabOrder\": 6000}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Years.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.Income\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Income\"}, \"Name\": \"Calculations.Income\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Income, ₹ crore, excluding bullion sales'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 205,
+          "z": 7000,
+          "width": 612,
+          "height": 440,
+          "config": "{\"name\": \"v0000000000000000007\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 205, \"z\": 7000, \"width\": 612, \"height\": 440, \"tabOrder\": 7000}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Years.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.EBIT Margin\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"EBIT Margin\"}, \"Name\": \"Calculations.EBIT Margin\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'EBIT margin, before exceptional items'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"valueAxis\": [{\"properties\": {\"start\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 655,
+          "z": 8000,
+          "width": 1240,
+          "height": 44,
+          "config": "{\"name\": \"v0000000000000000008\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 655, \"z\": 8000, \"width\": 1240, \"height\": 44, \"tabOrder\": 8000}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Source: Titan Company filings, FY22 to FY25. EBIT includes other income. The gold duty loss is ₹543 crore across Q2 and Q3 FY25.\", \"textStyle\": {\"fontSize\": \"10pt\"}}]}]}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "name": "page0000000000000001",
+      "displayName": "Where it moved",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 12,
+          "z": 9000,
+          "width": 1240,
+          "height": 48,
+          "config": "{\"name\": \"v0000000000000000009\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 12, \"z\": 9000, \"width\": 1240, \"height\": 48, \"tabOrder\": 9000}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Cost of goods took the margin down, and jewellery is where it shows\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 70,
+          "z": 10000,
+          "width": 612,
+          "height": 300,
+          "config": "{\"name\": \"v0000000000000000010\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 70, \"z\": 10000, \"width\": 612, \"height\": 300, \"tabOrder\": 10000}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Drivers.Driver\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.Margin Effect FY23 to FY25\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d0\", \"Entity\": \"Drivers\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d0\"}}, \"Property\": \"Driver\"}, \"Name\": \"Drivers.Driver\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Margin Effect FY23 to FY25\"}, \"Name\": \"Calculations.Margin Effect FY23 to FY25\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d0\"}}, \"Property\": \"Driver\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'What moved EBIT margin, FY23 to FY25, in points of margin'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 70,
+          "z": 11000,
+          "width": 612,
+          "height": 300,
+          "config": "{\"name\": \"v0000000000000000011\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 70, \"z\": 11000, \"width\": 612, \"height\": 300, \"tabOrder\": 11000}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Years.Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"Segments.Segment\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.Segment EBIT Margin\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"s1\", \"Entity\": \"Segments\", \"Type\": 0}, {\"Name\": \"c2\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s1\"}}, \"Property\": \"Segment\"}, \"Name\": \"Segments.Segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c2\"}}, \"Property\": \"Segment EBIT Margin\"}, \"Name\": \"Calculations.Segment EBIT Margin\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'EBIT margin by segment: jewellery 13.0% in FY23, 9.6% in FY25'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"valueAxis\": [{\"properties\": {\"start\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 380,
+          "z": 12000,
+          "width": 612,
+          "height": 275,
+          "config": "{\"name\": \"v0000000000000000012\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 380, \"z\": 12000, \"width\": 612, \"height\": 275, \"tabOrder\": 12000}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Years.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.Inventory\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Inventory\"}, \"Name\": \"Calculations.Inventory\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Closing inventory, ₹ crore'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 380,
+          "z": 13000,
+          "width": 612,
+          "height": 275,
+          "config": "{\"name\": \"v0000000000000000013\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 380, \"z\": 13000, \"width\": 612, \"height\": 275, \"tabOrder\": 13000}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Years.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"Calculations.Inventory Turnover\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Inventory Turnover\"}, \"Name\": \"Calculations.Inventory Turnover\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Inventory turnover, on average inventory'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"valueAxis\": [{\"properties\": {\"start\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 662,
+          "z": 14000,
+          "width": 1240,
+          "height": 44,
+          "config": "{\"name\": \"v0000000000000000014\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 662, \"z\": 14000, \"width\": 1240, \"height\": 44, \"tabOrder\": 14000}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Cost of goods assumes bullion is sold at about cost. FY22 segment EBIT is after a ₹54 crore exceptional item.\", \"textStyle\": {\"fontSize\": \"10pt\"}}]}]}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "name": "page0000000000000002",
+      "displayName": "Data and sources",
+      "filters": "[]",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 12,
+          "z": 15000,
+          "width": 1240,
+          "height": 48,
+          "config": "{\"name\": \"v0000000000000000015\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 12, \"z\": 15000, \"width\": 1240, \"height\": 48, \"tabOrder\": 15000}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"The numbers behind the charts\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 70,
+          "z": 16000,
+          "width": 1240,
+          "height": 240,
+          "config": "{\"name\": \"v0000000000000000016\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 70, \"z\": 16000, \"width\": 1240, \"height\": 240, \"tabOrder\": 16000}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Years.Year\"}, {\"queryRef\": \"Calculations.Income\"}, {\"queryRef\": \"Calculations.EBIT\"}, {\"queryRef\": \"Calculations.EBIT Margin\"}, {\"queryRef\": \"Calculations.EBIT Margin ex Duty\"}, {\"queryRef\": \"Calculations.Cost of Goods\"}, {\"queryRef\": \"Calculations.Inventory\"}, {\"queryRef\": \"Calculations.Inventory Turnover\"}, {\"queryRef\": \"Calculations.Store Count\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y0\", \"Entity\": \"Years\", \"Type\": 0}, {\"Name\": \"c1\", \"Entity\": \"Calculations\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}, \"Name\": \"Years.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Income\"}, \"Name\": \"Calculations.Income\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"EBIT\"}, \"Name\": \"Calculations.EBIT\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"EBIT Margin\"}, \"Name\": \"Calculations.EBIT Margin\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"EBIT Margin ex Duty\"}, \"Name\": \"Calculations.EBIT Margin ex Duty\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Cost of Goods\"}, \"Name\": \"Calculations.Cost of Goods\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Inventory\"}, \"Name\": \"Calculations.Inventory\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Inventory Turnover\"}, \"Name\": \"Calculations.Inventory Turnover\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c1\"}}, \"Property\": \"Store Count\"}, \"Name\": \"Calculations.Store Count\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y0\"}}, \"Property\": \"Year\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Titan consolidated, ₹ crore'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"total\": [{\"properties\": {\"totals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"values\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"columnHeaders\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 325,
+          "z": 17000,
+          "width": 1240,
+          "height": 370,
+          "config": "{\"name\": \"v0000000000000000017\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 325, \"z\": 17000, \"width\": 1240, \"height\": 370, \"tabOrder\": 17000}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Sources.SourceId\"}, {\"queryRef\": \"Sources.Document\"}, {\"queryRef\": \"Sources.Url\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s0\", \"Entity\": \"Sources\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s0\"}}, \"Property\": \"SourceId\"}, \"Name\": \"Sources.SourceId\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s0\"}}, \"Property\": \"Document\"}, \"Name\": \"Sources.Document\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s0\"}}, \"Property\": \"Url\"}, \"Name\": \"Sources.Url\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s0\"}}, \"Property\": \"SourceId\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sources'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#333333'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}, \"objects\": {\"total\": [{\"properties\": {\"totals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"values\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"columnHeaders\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

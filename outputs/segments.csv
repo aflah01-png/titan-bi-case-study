@@ -1,0 +1,21 @@
+fiscal_year,segment,income_ex_bullion,ebit_crore,income_share_pct,ebit_margin_pct
+FY22,Corporate,131,-44,0.5,
+FY23,Corporate,165,-98,0.4,
+FY24,Corporate,299,-48,0.6,
+FY25,Corporate,302,-47,0.5,
+FY22,EyeCare,517,51,1.8,9.9
+FY23,EyeCare,689,98,1.8,14.2
+FY24,EyeCare,726,80,1.5,11.0
+FY25,EyeCare,801,80,1.4,10.0
+FY22,Jewellery,24478,3055,87.5,12.5
+FY23,Jewellery,33706,4387,87.2,13.0
+FY24,Jewellery,41408,4812,87.2,11.6
+FY25,Jewellery,50842,4899,87.9,9.6
+FY22,Others,545,-14,1.9,-2.6
+FY23,Others,805,-48,2.1,-6.0
+FY24,Others,1138,5,2.4,0.4
+FY25,Others,1275,8,2.2,0.6
+FY22,Watches & Wearables,2317,74,8.3,3.2
+FY23,Watches & Wearables,3310,408,8.6,12.3
+FY24,Watches & Wearables,3930,393,8.3,10.0
+FY25,Watches & Wearables,4598,548,8.0,11.9
