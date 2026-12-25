@@ -17,7 +17,7 @@ A rebuild of my MBA project on BI and decision-making at Titan. The original use
 | Inventory turnover | 1.97x | 2.01x | 2.21x | 2.01x |
 | Stores | 2,178 | 2,710 | 3,035 | 3,312 |
 
-1. **Cost of goods took the margin down.** From FY23 to FY25 it cost 3.9 points of margin. Employee, advertising and other costs grew slower than income and gave back 1.2.
+1. **Cost of goods took the margin down.** From FY23 to FY25 it cost 3.9 points of margin. Employee, advertising and other costs grew slower than income and gave back 1.2. Depreciation took 0.1, so the net was 1.1.
 2. **A one-off explains part of it.** India cut customs duty on gold in July 2024. Titan put the hit at ₹290 crore in Q2 and ₹253 crore in Q3. Without it, FY25 margin is about 10.4%. That's still below FY23.
 3. **It's a jewellery story.** Jewellery is about 88% of income. Its margin went from 13.0% to 9.6%. Watches barely moved, 12.3% to 11.9%.
 4. **Stock doubled along with sales.** Most of the jump came in FY25, when inventory rose 48% against 22% income growth. Part of that will be the gold price, and these figures can't split price from volume.
